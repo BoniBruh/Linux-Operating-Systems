@@ -1,0 +1,499 @@
+Alex Iliev
+
+total 96784
+lrwxrwxrwx 1 root root          7 Oct 26 16:44 a2disconf -> a2enmod
+lrwxrwxrwx 1 root root          7 Oct 26 16:44 a2dismod -> a2enmod
+lrwxrwxrwx 1 root root          7 Oct 26 16:44 a2dissite -> a2enmod
+lrwxrwxrwx 1 root root          7 Oct 26 16:44 a2enconf -> a2enmod
+-rwxr-xr-x 1 root root      16276 May  3  2023 a2enmod
+lrwxrwxrwx 1 root root          7 Oct 26 16:44 a2ensite -> a2enmod
+-rwxr-xr-x 1 root root       9870 Oct 26 16:44 a2query
+-rwxr-xr-x 1 root root       3068 Jun  5  2023 aa-remove-unknown
+-rwxr-xr-x 1 root root      64120 Jun  5  2023 aa-status
+-rwxr-xr-x 1 root root        137 Feb 10  2022 aa-teardown
+-rwxr-xr-x 1 root root      14904 Mar 17  2022 accessdb
+-rwxr-xr-x 1 root root       3075 Jul  4  2022 addgnupghome
+lrwxrwxrwx 1 root root          7 Jan  6  2021 addgroup -> adduser
+-rwxr-xr-x 1 root root       1051 Mar 23  2022 add-shell
+-rwxr-xr-x 1 root root      38247 Jan  6  2021 adduser
+-rwxr-xr-x 1 root root      56888 Feb 21  2022 agetty
+-rwxr-xr-x 1 root root     758672 Oct 26 16:44 apache2
+-rwxr-xr-x 1 root root       7229 May  3  2023 apache2ctl
+lrwxrwxrwx 1 root root         10 Oct 26 16:44 apachectl -> apache2ctl
+-rwxr-xr-x 1 root root    1543872 Jun  5  2023 apparmor_parser
+lrwxrwxrwx 1 root root          9 Jun  5  2023 apparmor_status -> aa-status
+-rwxr-xr-x 1 root root       2217 Jul  4  2022 applygnupgdefaults
+-rwxr-xr-x 1 root root      63088 Mar 24  2022 arp
+-rwxr-xr-x 1 root root      26960 Mar 24  2022 arpd
+lrwxrwxrwx 1 root root         27 May 15  2020 arptables -> /etc/alternatives/arptables
+lrwxrwxrwx 1 root root         17 Jan 16 23:14 arptables-nft -> xtables-nft-multi
+lrwxrwxrwx 1 root root         17 Jan 16 23:14 arptables-nft-restore -> xtables-nft-multi
+lrwxrwxrwx 1 root root         17 Jan 16 23:14 arptables-nft-save -> xtables-nft-multi
+lrwxrwxrwx 1 root root         35 May 15  2020 arptables-restore -> /etc/alternatives/arptables-restore
+lrwxrwxrwx 1 root root         32 May 15  2020 arptables-save -> /etc/alternatives/arptables-save
+-rwxr-xr-x 1 root root      35144 Jun  2  2022 badblocks
+-rwxr-xr-x 1 root root      14648 Mar 23  2022 bcache-super-show
+-rwxr-xr-x 1 root root      23760 Aug 24  2022 biosdecode
+-rwxr-xr-x 1 root root      16351 Feb 16  2022 blkdeactivate
+-rwxr-xr-x 1 root root      22904 Feb 21  2022 blkdiscard
+-rwxr-xr-x 1 root root      51616 Feb 21  2022 blkid
+-rwxr-xr-x 1 root root      39224 Oct 20  2022 blkmapd
+-rwxr-xr-x 1 root root      35192 Feb 21  2022 blkzone
+-rwxr-xr-x 1 root root      31096 Feb 21  2022 blockdev
+-rwxr-xr-x 1 root root      39152 Mar 23  2022 brctl
+-rwxr-xr-x 1 root root      94712 Mar 24  2022 bridge
+lrwxrwxrwx 1 root root         11 Mar 18  2022 cache_check -> pdata_tools
+lrwxrwxrwx 1 root root         11 Mar 18  2022 cache_dump -> pdata_tools
+lrwxrwxrwx 1 root root         11 Mar 18  2022 cache_metadata_size -> pdata_tools
+lrwxrwxrwx 1 root root         11 Mar 18  2022 cache_repair -> pdata_tools
+lrwxrwxrwx 1 root root         11 Mar 18  2022 cache_restore -> pdata_tools
+lrwxrwxrwx 1 root root         11 Mar 18  2022 cache_writeback -> pdata_tools
+-rwxr-xr-x 1 root root      31032 Jun  7  2023 capsh
+-rwxr-xr-x 1 root root      97000 Feb 21  2022 cfdisk
+-rwxr-xr-x 1 root root     154096 Mar 23  2022 cgdisk
+-rwxr-xr-x 1 root root      35136 Feb 24  2022 chat
+-rwxr-xr-x 1 root root      31096 Feb 21  2022 chcpu
+-rwxr-xr-x 1 root root       1444 Mar 23  2022 check-bios-nx
+-rwxr-xr-x 1 root root        952 Apr 26  2011 check_forensic
+-rwxr-xr-x 1 root root      59528 Feb  6 14:54 chgpasswd
+-rwxr-xr-x 1 root root      35192 Feb 21  2022 chmem
+-rwxr-xr-x 1 root root      55464 Feb  6 14:54 chpasswd
+-rwxr-xr-x 1 root root      39432 Jan  8 16:56 chroot
+lrwxrwxrwx 1 root root          4 Feb  6 14:54 cpgr -> cppw
+-rwxr-xr-x 1 root root      49448 Feb  6 14:54 cppw
+-rwxr-xr-x 1 root root      14488 Mar 17  2022 cracklib-check
+-rwxr-xr-x 1 root root        231 Mar 17  2022 cracklib-format
+-rwxr-xr-x 1 root root      14488 Mar 17  2022 cracklib-packer
+-rwxr-xr-x 1 root root      14488 Mar 17  2022 cracklib-unpacker
+-rwxr-xr-x 1 root root        990 Mar 17  2022 create-cracklib-dict
+-rwxr-xr-x 1 root root      51792 Mar 23  2022 cron
+-rwxr-xr-x 1 root root       1544 Jan 13  2022 cryptdisks_start
+-rwxr-xr-x 1 root root        844 Jan 13  2022 cryptdisks_stop
+-rwxr-xr-x 1 root root     173616 Aug 22  2023 cryptsetup
+-rwxr-xr-x 1 root root      92544 Aug 22  2023 cryptsetup-reencrypt
+-rwxr-xr-x 1 root root      24096 Aug 22  2023 cryptsetup-ssh
+-rwxr-xr-x 1 root root      14712 Feb 21  2022 ctrlaltdel
+-rwxr-xr-x 1 root root      82448 Mar 24  2022 dcb
+-rwxr-xr-x 1 root root     235320 Jun  2  2022 debugfs
+lrwxrwxrwx 1 root root          7 Jan  6  2021 delgroup -> deluser
+-rwxr-xr-x 1 root root      16495 Jan  6  2021 deluser
+lrwxrwxrwx 1 root root          9 Aug 17  2021 depmod -> /bin/kmod
+-rwxr-xr-x 1 root root     146288 Mar 24  2022 devlink
+-rwxr-xr-x 1 root root     453280 Jan 31  2023 dhclient
+-rwxr-xr-x 1 root root      16304 Jan 31  2023 dhclient-script
+-rwxr-xr-x 1 root root      51584 Feb 16  2022 dmeventd
+-rwxr-xr-x 1 root root     121840 Aug 24  2022 dmidecode
+-rwxr-xr-x 1 root root     175112 Feb 16  2022 dmsetup
+lrwxrwxrwx 1 root root          7 Feb 16  2022 dmstats -> dmsetup
+-rwxr-xr-x 1 root root     491768 Feb 14 21:23 dnsmasq
+lrwxrwxrwx 1 root root          8 Mar 23  2022 dosfsck -> fsck.fat
+lrwxrwxrwx 1 root root          8 Mar 23  2022 dosfslabel -> fatlabel
+-rwxr-xr-x 1 root root       3663 Feb 20  2022 dpkg-preconfigure
+-rwxr-xr-x 1 root root       4485 Feb 20  2022 dpkg-reconfigure
+-rwxr-xr-x 1 root root      31040 Jun  2  2022 dumpe2fs
+-rwxr-xr-x 1 root root      14648 Jun  2  2022 e2freefrag
+-rwxr-xr-x 1 root root     360280 Jun  2  2022 e2fsck
+-rwxr-xr-x 1 root root      43328 Jun  2  2022 e2image
+lrwxrwxrwx 1 root root          7 Jun  2  2022 e2label -> tune2fs
+lrwxrwxrwx 1 root root          8 Jun  2  2022 e2mmpstatus -> dumpe2fs
+-rwxr-xr-x 1 root root       7296 Jun  2  2022 e2scrub
+-rwxr-xr-x 1 root root       5395 Jun  2  2022 e2scrub_all
+-rwxr-xr-x 1 root root      22840 Jun  2  2022 e2undo
+-rwxr-xr-x 1 root root      31104 Jun  2  2022 e4crypt
+-rwxr-xr-x 1 root root      31032 Jun  2  2022 e4defrag
+lrwxrwxrwx 1 root root         26 May 15  2020 ebtables -> /etc/alternatives/ebtables
+lrwxrwxrwx 1 root root         17 Jan 16 23:14 ebtables-nft -> xtables-nft-multi
+lrwxrwxrwx 1 root root         17 Jan 16 23:14 ebtables-nft-restore -> xtables-nft-multi
+lrwxrwxrwx 1 root root         17 Jan 16 23:14 ebtables-nft-save -> xtables-nft-multi
+lrwxrwxrwx 1 root root         34 May 15  2020 ebtables-restore -> /etc/alternatives/ebtables-restore
+lrwxrwxrwx 1 root root         31 May 15  2020 ebtables-save -> /etc/alternatives/ebtables-save
+lrwxrwxrwx 1 root root         11 Mar 18  2022 era_check -> pdata_tools
+lrwxrwxrwx 1 root root         11 Mar 18  2022 era_dump -> pdata_tools
+lrwxrwxrwx 1 root root         11 Mar 18  2022 era_invalidate -> pdata_tools
+lrwxrwxrwx 1 root root         11 Mar 18  2022 era_restore -> pdata_tools
+-rwxr-xr-x 1 root root     564712 Jan 19  2022 ethtool
+-rwxr-xr-x 1 root root      14488 Jan 10 15:54 faillock
+-rwxr-xr-x 1 root root      39304 Mar 23  2022 fatlabel
+-rwxr-xr-x 1 root root     113064 Feb 21  2022 fdisk
+-rwxr-xr-x 1 root root      18760 Jun  2  2022 filefrag
+-rwxr-xr-x 1 root root      14712 Feb 21  2022 findfs
+-rwxr-xr-x 1 root root      59880 Mar 23  2022 fixparts
+-rwxr-xr-x 1 root root      24519 Feb 16  2022 fsadm
+-rwxr-xr-x 1 root root      43432 Feb 21  2022 fsck
+-rwxr-xr-x 1 root root       1185 Feb 24  2022 fsck.btrfs
+-rwxr-xr-x 1 root root      31160 Feb 21  2022 fsck.cramfs
+lrwxrwxrwx 1 root root          6 Jun  2  2022 fsck.ext2 -> e2fsck
+lrwxrwxrwx 1 root root          6 Jun  2  2022 fsck.ext3 -> e2fsck
+lrwxrwxrwx 1 root root          6 Jun  2  2022 fsck.ext4 -> e2fsck
+-rwxr-xr-x 1 root root      84360 Mar 23  2022 fsck.fat
+-rwxr-xr-x 1 root root      55704 Feb 21  2022 fsck.minix
+lrwxrwxrwx 1 root root          8 Mar 23  2022 fsck.msdos -> fsck.fat
+lrwxrwxrwx 1 root root          8 Mar 23  2022 fsck.vfat -> fsck.fat
+-rwxr-xr-x 1 root root       1968 Feb  9  2022 fsck.xfs
+-rwxr-xr-x 1 root root      14712 Feb 21  2022 fsfreeze
+-rwxr-xr-x 1 root root      18744 Dec 14  2021 fstab-decode
+-rwxr-xr-x 1 root root      43384 Feb 21  2022 fstrim
+-rwxr-xr-x 1 root root     178672 Mar 23  2022 gdisk
+-rwxr-xr-x 1 root root      92608 Mar 24  2022 genl
+-rwxr-xr-x 1 root root      14648 Jun  7  2023 getcap
+-rwxr-xr-x 1 root root      14648 Jun  7  2023 getpcaps
+lrwxrwxrwx 1 root root          6 Feb 21  2022 getty -> agetty
+-rwxr-xr-x 1 root root      68520 Feb  6 14:54 groupadd
+-rwxr-xr-x 1 root root      64232 Feb  6 14:54 groupdel
+-rwxr-xr-x 1 root root      55488 Feb  6 14:54 groupmems
+-rwxr-xr-x 1 root root      68424 Feb  6 14:54 groupmod
+-rwxr-xr-x 1 root root      59528 Feb  6 14:54 grpck
+-rwxr-xr-x 1 root root      51208 Feb  6 14:54 grpconv
+-rwxr-xr-x 1 root root      51208 Feb  6 14:54 grpunconv
+lrwxrwxrwx 1 root root         35 Dec 18  2022 grub-bios-setup -> ../lib/grub/i386-pc/grub-bios-setup
+-rwxr-xr-x 1 root root    1204128 Dec 18  2022 grub-install
+-rwxr-xr-x 1 root root     951408 Dec 18  2022 grub-macbless
+-rwxr-xr-x 1 root root       8805 Dec 18  2022 grub-mkconfig
+-rwxr-xr-x 1 root root     220880 Dec 18  2022 grub-mkdevicemap
+-rwxr-xr-x 1 root root     963952 Dec 18  2022 grub-probe
+-rwxr-xr-x 1 root root       4841 Dec 18  2022 grub-reboot
+-rwxr-xr-x 1 root root       3556 Dec 18  2022 grub-set-default
+lrwxrwxrwx 1 root root         14 Nov 21 22:57 halt -> /bin/systemctl
+-rwxr-xr-x 1 root root     142776 Mar 23  2022 hdparm
+-rwxr-xr-x 1 root root      14648 Oct 26 16:44 httxt2dbm
+-rwxr-xr-x 1 root root      51704 Feb 21  2022 hwclock
+-rwxr-xr-x 1 root root      31128 Jan  2 15:22 iconvconfig
+-rwxr-xr-x 1 root root      79024 Mar 24  2022 ifconfig
+-rwxr-xr-x 1 root root      43552 Aug 25  2020 inetd
+lrwxrwxrwx 1 root root         20 Nov 21 22:57 init -> /lib/systemd/systemd
+lrwxrwxrwx 1 root root          9 Aug 17  2021 insmod -> /bin/kmod
+-rwxr-xr-x 1 root root       2659 Mar 23  2022 installkernel
+-rwxr-xr-x 1 root root      55368 Aug 22  2023 integritysetup
+-rwxr-xr-x 1 root root      56000 Mar 24  2022 in.telnetd
+-rwxr-xr-x 1 root root      16507 Dec  7  2021 invoke-rc.d
+lrwxrwxrwx 1 root root          7 Mar 24  2022 ip -> /bin/ip
+lrwxrwxrwx 1 root root         27 May 15  2020 ip6tables -> /etc/alternatives/ip6tables
+lrwxrwxrwx 1 root root         14 Jan 16 23:14 ip6tables-apply -> iptables-apply
+lrwxrwxrwx 1 root root         20 Jan 16 23:14 ip6tables-legacy -> xtables-legacy-multi
+lrwxrwxrwx 1 root root         20 Jan 16 23:14 ip6tables-legacy-restore -> xtables-legacy-multi
+lrwxrwxrwx 1 root root         20 Jan 16 23:14 ip6tables-legacy-save -> xtables-legacy-multi
+lrwxrwxrwx 1 root root         17 Jan 16 23:14 ip6tables-nft -> xtables-nft-multi
+lrwxrwxrwx 1 root root         17 Jan 16 23:14 ip6tables-nft-restore -> xtables-nft-multi
+lrwxrwxrwx 1 root root         17 Jan 16 23:14 ip6tables-nft-save -> xtables-nft-multi
+lrwxrwxrwx 1 root root         35 May 15  2020 ip6tables-restore -> /etc/alternatives/ip6tables-restore
+lrwxrwxrwx 1 root root         17 Jan 16 23:14 ip6tables-restore-translate -> xtables-nft-multi
+lrwxrwxrwx 1 root root         32 May 15  2020 ip6tables-save -> /etc/alternatives/ip6tables-save
+lrwxrwxrwx 1 root root         17 Jan 16 23:14 ip6tables-translate -> xtables-nft-multi
+-rwxr-xr-x 1 root root      18744 Mar 24  2022 ipmaddr
+lrwxrwxrwx 1 root root         26 May 15  2020 iptables -> /etc/alternatives/iptables
+-rwxr-xr-x 1 root root       7057 Jan 16  2021 iptables-apply
+lrwxrwxrwx 1 root root         20 Jan 16 23:14 iptables-legacy -> xtables-legacy-multi
+lrwxrwxrwx 1 root root         20 Jan 16 23:14 iptables-legacy-restore -> xtables-legacy-multi
+lrwxrwxrwx 1 root root         20 Jan 16 23:14 iptables-legacy-save -> xtables-legacy-multi
+lrwxrwxrwx 1 root root         17 Jan 16 23:14 iptables-nft -> xtables-nft-multi
+lrwxrwxrwx 1 root root         17 Jan 16 23:14 iptables-nft-restore -> xtables-nft-multi
+lrwxrwxrwx 1 root root         17 Jan 16 23:14 iptables-nft-save -> xtables-nft-multi
+lrwxrwxrwx 1 root root         34 May 15  2020 iptables-restore -> /etc/alternatives/iptables-restore
+lrwxrwxrwx 1 root root         17 Jan 16 23:14 iptables-restore-translate -> xtables-nft-multi
+lrwxrwxrwx 1 root root         31 May 15  2020 iptables-save -> /etc/alternatives/iptables-save
+lrwxrwxrwx 1 root root         17 Jan 16 23:14 iptables-translate -> xtables-nft-multi
+-rwxr-xr-x 1 root root      18744 Mar 24  2022 iptunnel
+-rwxr-xr-x 1 root root      68464 Oct 16 12:22 irqbalance
+-rwxr-xr-x 1 root root      35208 Oct 16 12:22 irqbalance-ui
+-rwxr-xr-x 1 root root     408024 Jan 19  2022 iscsiadm
+-rwxr-xr-x 1 root root     305720 Jan 19  2022 iscsid
+-rwxr-xr-x 1 root root       5293 Sep  6  2021 iscsi_discovery
+-rwxr-xr-x 1 root root      14648 Jan 19  2022 iscsi-iname
+-rwxr-xr-x 1 root root     281152 Jan 19  2022 iscsistart
+-rwxr-xr-x 1 root root      14712 Feb 21  2022 isosize
+lrwxrwxrwx 1 root root         11 Oct  7  2021 iucode-tool -> iucode_tool
+-rwxr-xr-x 1 root root      59736 Oct  7  2021 iucode_tool
+-rwxr-xr-x 1 root root     285984 Mar 24  2022 iw
+-rwxr-xr-x 1 root root      18600 Dec 16  2022 kbdrate
+-rwxr-xr-x 1 root root      31120 Feb 28  2022 key.dns_resolver
+-rwxr-xr-x 1 root root      31112 Dec 14  2021 killall5
+-rwxr-xr-x 1 root root      47272 Nov  1 00:21 kpartx
+-rwxr-xr-x 1 root root       3482 Mar 23  2022 kvm-ok
+-rwxr-xr-x 1 root root      27000 Feb 21  2022 ldattach
+-rwxr-xr-x 1 root root        387 Jan  2 15:22 ldconfig
+-rwxr-xr-x 1 root root    1213960 Jan  2 15:22 ldconfig.real
+-rwxr-xr-x 1 root root     546440 Nov 29 23:52 libvirtd
+-rwxr-xr-x 1 root root     224344 Apr  1  2022 libvirt-dbus
+-rwxr-xr-x 1 root root       4398 Jul 26  2023 locale-gen
+-rwxr-xr-x 1 root root     104696 May 25  2022 logrotate
+-rwxr-xr-x 1 root root      14496 Jun  2  2022 logsave
+-rwxr-xr-x 1 root root      72200 Feb 21  2022 losetup
+lrwxrwxrwx 1 root root          7 Jul  1  2021 lsmdev -> mdevctl
+lrwxrwxrwx 1 root root          9 Aug 17  2021 lsmod -> /bin/kmod
+-rwxr-xr-x 1 root root       3401 Jan 13  2022 luksformat
+lrwxrwxrwx 1 root root          3 Feb 16  2022 lvchange -> lvm
+lrwxrwxrwx 1 root root          3 Feb 16  2022 lvconvert -> lvm
+lrwxrwxrwx 1 root root          3 Feb 16  2022 lvcreate -> lvm
+lrwxrwxrwx 1 root root          3 Feb 16  2022 lvdisplay -> lvm
+lrwxrwxrwx 1 root root          3 Feb 16  2022 lvextend -> lvm
+-rwxr-xr-x 1 root root    3027680 Feb 16  2022 lvm
+lrwxrwxrwx 1 root root          3 Feb 16  2022 lvmconfig -> lvm
+lrwxrwxrwx 1 root root          3 Feb 16  2022 lvmdiskscan -> lvm
+-rwxr-xr-x 1 root root      10312 Feb 16  2022 lvmdump
+-rwxr-xr-x 1 root root     242008 Feb 16  2022 lvmpolld
+lrwxrwxrwx 1 root root          3 Feb 16  2022 lvmsadc -> lvm
+lrwxrwxrwx 1 root root          3 Feb 16  2022 lvmsar -> lvm
+lrwxrwxrwx 1 root root          3 Feb 16  2022 lvreduce -> lvm
+lrwxrwxrwx 1 root root          3 Feb 16  2022 lvremove -> lvm
+lrwxrwxrwx 1 root root          3 Feb 16  2022 lvrename -> lvm
+lrwxrwxrwx 1 root root          3 Feb 16  2022 lvresize -> lvm
+lrwxrwxrwx 1 root root          3 Feb 16  2022 lvs -> lvm
+lrwxrwxrwx 1 root root          3 Feb 16  2022 lvscan -> lvm
+-rwxr-xr-x 1 root root      22912 Mar 23  2022 make-bcache
+-rwxr-xr-x 1 root root       6812 Dec 30  2021 make-ssl-cert
+-rwxr-xr-x 1 root root     615744 Apr 11  2023 mdadm
+-rwxr-xr-x 1 root root      28603 Jul  1  2021 mdevctl
+-rwxr-xr-x 1 root root     264640 Apr 11  2023 mdmon
+-rwxr-xr-x 1 root root      27376 Mar 24  2022 mii-tool
+lrwxrwxrwx 1 root root          8 Mar 23  2022 mkdosfs -> mkfs.fat
+-rwxr-xr-x 1 root root     133752 Jun  2  2022 mke2fs
+-rwxr-xr-x 1 root root      14712 Feb 21  2022 mkfs
+-rwxr-xr-x 1 root root      22904 Feb 21  2022 mkfs.bfs
+-rwxr-xr-x 1 root root     482560 Feb 24  2022 mkfs.btrfs
+-rwxr-xr-x 1 root root      35128 Feb 21  2022 mkfs.cramfs
+lrwxrwxrwx 1 root root          6 Jun  2  2022 mkfs.ext2 -> mke2fs
+lrwxrwxrwx 1 root root          6 Jun  2  2022 mkfs.ext3 -> mke2fs
+lrwxrwxrwx 1 root root          6 Jun  2  2022 mkfs.ext4 -> mke2fs
+-rwxr-xr-x 1 root root      52048 Mar 23  2022 mkfs.fat
+-rwxr-xr-x 1 root root      43400 Feb 21  2022 mkfs.minix
+lrwxrwxrwx 1 root root          8 Mar 23  2022 mkfs.msdos -> mkfs.fat
+lrwxrwxrwx 1 root root          6 Nov  1  2022 mkfs.ntfs -> mkntfs
+lrwxrwxrwx 1 root root          8 Mar 23  2022 mkfs.vfat -> mkfs.fat
+-rwxr-xr-x 1 root root     391952 Feb  9  2022 mkfs.xfs
+-rwxr-xr-x 1 root root      22704 Jan 10 15:54 mkhomedir_helper
+-rwxr-xr-x 1 root root      12453 Jul 25  2023 mkinitramfs
+-rwxr-xr-x 1 root root      14648 Jun  2  2022 mklost+found
+-rwxr-xr-x 1 root root      72072 Nov  1  2022 mkntfs
+-rwxr-xr-x 1 root root      47488 Feb 21  2022 mkswap
+-rwxr-xr-x 1 root root    2194240 Dec 20 07:35 ModemManager
+lrwxrwxrwx 1 root root          9 Aug 17  2021 modinfo -> /bin/kmod
+lrwxrwxrwx 1 root root          9 Aug 17  2021 modprobe -> /bin/kmod
+lrwxrwxrwx 1 root root         11 Mar 23  2022 mount.fuse -> mount.fuse3
+-rwxr-xr-x 1 root root      18736 Mar 23  2022 mount.fuse3
+lrwxrwxrwx 1 root root         15 Nov  1  2022 mount.lowntfs-3g -> /bin/lowntfs-3g
+-rwsr-xr-x 1 root root     101048 Oct 20  2022 mount.nfs
+lrwxrwxrwx 1 root root          9 Oct 20  2022 mount.nfs4 -> mount.nfs
+lrwxrwxrwx 1 root root         13 Nov  1  2022 mount.ntfs -> mount.ntfs-3g
+lrwxrwxrwx 1 root root         12 Nov  1  2022 mount.ntfs-3g -> /bin/ntfs-3g
+-rwxr-xr-x 1 root root      43299 Oct 20  2022 mountstats
+-rwxr-xr-x 1 root root      31800 Nov  1 00:21 mpathpersist
+-rwxr-xr-x 1 root root      34968 Nov  1 00:21 multipath
+-rwxr-xr-x 1 root root     137480 Nov  1 00:21 multipathd
+-rwxr-xr-x 1 root root   55316248 Jan 17 22:13 mysqld
+-rwxr-xr-x 1 root root      14824 Mar 24  2022 nameif
+-rwxr-xr-x 1 root root      39267 May 16  2022 needrestart
+lrwxrwxrwx 1 root root         31 Sep  4  2023 netplan -> ../share/netplan/netplan.script
+-rwxr-xr-x 1 root root    3255560 Jun  9  2022 NetworkManager
+-rwxr-xr-x 1 root root      76520 Feb  6 14:54 newusers
+-rwxr-xr-x 1 root root      18736 Jan 16 23:14 nfnl_osf
+-rwxr-xr-x 1 root root      39600 Oct 20  2022 nfsconf
+-rwxr-xr-x 1 root root      22848 Oct 20  2022 nfsidmap
+-rwxr-xr-x 1 root root      24998 Oct 20  2022 nfsiostat
+-rwxr-xr-x 1 root root      38184 Oct 20  2022 nfsstat
+-rwxr-xr-x 1 root root      26856 Aug 10  2022 nft
+-rwxr-xr-x 1 root root      14640 Feb  6 14:54 nologin
+-rwxr-xr-x 1 root root      51592 Nov  1  2022 ntfsclone
+-rwxr-xr-x 1 root root      35200 Nov  1  2022 ntfscp
+-rwxr-xr-x 1 root root      22912 Nov  1  2022 ntfslabel
+-rwxr-xr-x 1 root root      63888 Nov  1  2022 ntfsresize
+-rwxr-xr-x 1 root root      51592 Nov  1  2022 ntfsundelete
+-rwxr-xr-x 1 root root       2228 Jul 20  2019 on_ac_power
+-rwxr-xr-x 1 root root       2510 Aug 17  2020 overlayroot-chroot
+-rwxr-xr-x 1 root root      14792 Aug 24  2022 ownership
+-rwxr-xr-x 1 root root      20992 Feb  7  2022 pam-auth-update
+-rwxr-sr-x 1 root shadow    22680 Jan 10 15:54 pam_extrausers_chkpwd
+-rwxr-xr-x 1 root root      30872 Jan 10 15:54 pam_extrausers_update
+-rwxr-xr-x 1 root root       2890 Aug 12  2020 pam_getenv
+-rwxr-xr-x 1 root root      14488 Jan 10 15:54 pam_timestamp_check
+-rwxr-xr-x 1 root root      88472 Mar 24  2022 parted
+-rwxr-xr-x 1 root root      14720 Mar 24  2022 partprobe
+-rwxr-xr-x 1 root root    1389608 Mar 18  2022 pdata_tools
+lrwxrwxrwx 1 root root          8 Jan 21 11:30 phpdismod -> phpenmod
+-rwxr-xr-x 1 root root       7278 Jan  9 14:01 phpenmod
+-rwxr-xr-x 1 root root       6389 Jan  9 14:01 phpquery
+-rwxr-xr-x 1 root root      14712 Feb 21  2022 pivot_root
+-rwxr-xr-x 1 root root      14648 Mar 24  2022 plipconfig
+-rwxr-xr-x 1 root root      47568 Feb 17  2022 plocate-build
+-rwxr-xr-x 1 root root     154168 Mar 18  2022 plymouthd
+lrwxrwxrwx 1 root root         14 Nov 21 22:57 poweroff -> /bin/systemctl
+-rwsr-xr-- 1 root dip      424512 Feb 24  2022 pppd
+-rwxr-xr-x 1 root root      18832 Feb 24  2022 pppdump
+-rwxr-xr-x 1 root root      22832 Feb 24  2022 pppoe-discovery
+-rwxr-xr-x 1 root root      18736 Feb 24  2022 pppstats
+-rwxr-xr-x 1 root root      64568 Mar 24  2022 pptp
+-rwxr-xr-x 1 root root       6616 Mar 24  2022 pptpsetup
+lrwxrwxrwx 1 root root          3 Feb 16  2022 pvchange -> lvm
+lrwxrwxrwx 1 root root          3 Feb 16  2022 pvck -> lvm
+lrwxrwxrwx 1 root root          3 Feb 16  2022 pvcreate -> lvm
+lrwxrwxrwx 1 root root          3 Feb 16  2022 pvdisplay -> lvm
+lrwxrwxrwx 1 root root          3 Feb 16  2022 pvmove -> lvm
+lrwxrwxrwx 1 root root          3 Feb 16  2022 pvremove -> lvm
+lrwxrwxrwx 1 root root          3 Feb 16  2022 pvresize -> lvm
+lrwxrwxrwx 1 root root          3 Feb 16  2022 pvs -> lvm
+lrwxrwxrwx 1 root root          3 Feb 16  2022 pvscan -> lvm
+-rwxr-xr-x 1 root root      51336 Feb  6 14:54 pwck
+-rwxr-xr-x 1 root root      47112 Feb  6 14:54 pwconv
+-rwxr-xr-x 1 root root      43016 Feb  6 14:54 pwunconv
+-rwxr-xr-x 1 root root       3294 Jan 25 12:52 qemu-make-debian-root
+-rwxr-xr-x 1 root root      33104 Mar 24  2022 rarp
+-rwxr-xr-x 1 root root      14728 Dec  4  2021 rdmsr
+-rwxr-xr-x 1 root root      22936 Feb 21  2022 readprofile
+lrwxrwxrwx 1 root root         14 Nov 21 22:57 reboot -> /bin/systemctl
+-rwxr-xr-x 1 root root       1099 Mar 23  2022 remove-shell
+-rwxr-xr-x 1 root root      26944 Feb 28  2022 request-key
+-rwxr-xr-x 1 root root      67896 Jun  2  2022 resize2fs
+lrwxrwxrwx 1 root root          9 Aug 17  2021 rmmod -> /bin/kmod
+lrwxrwxrwx 1 root root         21 Feb  3  2020 rmt -> /etc/alternatives/rmt
+-rwxr-xr-x 1 root root      59976 Dec  5 07:15 rmt-tar
+-rwxr-xr-x 1 root root      65808 Mar 24  2022 route
+-rwxr-xr-x 1 root root      63912 Feb 16  2022 rpcbind
+-rwxr-xr-x 1 root root      18816 Oct 20  2022 rpcdebug
+-rwxr-xr-x 1 root root      88576 Oct 20  2022 rpc.gssd
+-rwxr-xr-x 1 root root      47592 Oct 20  2022 rpc.idmapd
+lrwxrwxrwx 1 root root         14 Feb 16  2022 rpcinfo -> ../bin/rpcinfo
+-rwxr-xr-x 1 root root      80944 Oct 20  2022 rpc.statd
+-rwxr-xr-x 1 root root      47512 Oct 20  2022 rpc.svcgssd
+-rwxr-xr-x 1 root root     785600 May  2  2022 rsyslogd
+-rwxr-xr-x 1 root root      28992 Mar 24  2022 rtacct
+-rwxr-xr-x 1 root root      35192 Feb 21  2022 rtcwake
+-rwxr-xr-x 1 root root      92560 Mar 24  2022 rtmon
+lrwxrwxrwx 1 root root         14 Nov 21 22:57 runlevel -> /bin/systemctl
+-rwxr-xr-x 1 root root      55672 Feb 21  2022 runuser
+-rwxr-xr-x 1 root root      14688 Mar 25  2022 safe_finger
+-rwxr-xr-x 1 root root       9097 Feb 16  2022 service
+-rwxr-xr-x 1 root root      14648 Jun  7  2023 setcap
+-rwxr-xr-x 1 root root      14568 Dec 16  2022 setvesablank
+-rwxr-xr-x 1 root root      14632 Dec 16  2022 setvtrgb
+-rwxr-xr-x 1 root root     104824 Feb 21  2022 sfdisk
+-rwxr-xr-x 1 root root     166384 Mar 23  2022 sgdisk
+-rwxr-xr-x 1 root root        885 Nov 11  2021 shadowconfig
+-rwxr-xr-x 1 root root      14920 Oct 20  2022 showmount
+lrwxrwxrwx 1 root root         14 Nov 21 22:57 shutdown -> /bin/systemctl
+-rwxr-xr-x 1 root root      36944 Mar 24  2022 slattach
+-rwxr-xr-x 1 root root      51688 Oct 20  2022 sm-notify
+-rwxr-xr-x 1 root root       2415 Oct 26 16:44 split-logfile
+-rwxr-xr-x 1 root root     921288 Jan  2 18:54 sshd
+-rwxr-xr-x 1 root root       1023 Oct 20  2022 start-statd
+-rwxr-xr-x 1 root root      48488 Feb 23 16:53 start-stop-daemon
+-rwxr-xr-x 1 root root     204904 Apr  3  2023 sudo_logsrvd
+-rwxr-xr-x 1 root root     109912 Apr  3  2023 sudo_sendlog
+-rwxr-xr-x 1 root root      43384 Feb 21  2022 sulogin
+-rwxr-xr-x 1 root root      22904 Feb 21  2022 swaplabel
+-rwxr-xr-x 1 root root      22904 Feb 21  2022 swapoff
+-rwxr-xr-x 1 root root      43384 Feb 21  2022 swapon
+-rwxr-xr-x 1 root root      18808 Feb 21  2022 switch_root
+-rwxr-xr-x 1 root root      30960 Oct 31 13:36 sysctl
+-rwxr-xr-x 1 root root        936 Dec  5 07:15 tarcat
+-rwxr-xr-x 1 root root     628816 Mar 24  2022 tc
+-rwxr-xr-x 1 root root      14648 Mar 25  2022 tcpd
+-rwxr-xr-x 1 root root      31136 Mar 25  2022 tcpdchk
+-rwxr-xr-x 1 root root      22848 Mar 25  2022 tcpdmatch
+lrwxrwxrwx 1 root root         14 Nov 21 22:57 telinit -> /bin/systemctl
+-rwxr-xr-x 1 root root     567912 Aug 10  2023 thermald
+lrwxrwxrwx 1 root root         11 Mar 18  2022 thin_check -> pdata_tools
+lrwxrwxrwx 1 root root         11 Mar 18  2022 thin_delta -> pdata_tools
+lrwxrwxrwx 1 root root         11 Mar 18  2022 thin_dump -> pdata_tools
+lrwxrwxrwx 1 root root         11 Mar 18  2022 thin_ls -> pdata_tools
+lrwxrwxrwx 1 root root         11 Mar 18  2022 thin_metadata_size -> pdata_tools
+lrwxrwxrwx 1 root root         11 Mar 18  2022 thin_repair -> pdata_tools
+lrwxrwxrwx 1 root root         11 Mar 18  2022 thin_restore -> pdata_tools
+lrwxrwxrwx 1 root root         11 Mar 18  2022 thin_rmap -> pdata_tools
+lrwxrwxrwx 1 root root         11 Mar 18  2022 thin_trim -> pdata_tools
+-rwxr-xr-x 1 root root      92608 Mar 24  2022 tipc
+-rwxr-xr-x 1 root root      14648 Mar 25  2022 try-from
+-rwxr-xr-x 1 root root     105016 Jun  2  2022 tune2fs
+-rwxr-xr-x 1 root root        106 Feb 21 14:46 tzconfig
+-rwxr-xr-x 1 root root       4938 Jul 17  2023 ufw
+lrwxrwxrwx 1 root root          9 Oct 20  2022 umount.nfs -> mount.nfs
+lrwxrwxrwx 1 root root          9 Oct 20  2022 umount.nfs4 -> mount.nfs
+-rwxr-xr-x 1 root root      14640 Apr  8  2022 umount.udisks2
+-rwxr-sr-x 1 root shadow    26776 Jan 10 15:54 unix_chkpwd
+-rwxr-xr-x 1 root root      30872 Jan 10 15:54 unix_update
+-rwxr-xr-x 1 root root      89704 Dec 26  2021 update-binfmts
+-rwxr-xr-x 1 root root       5418 May 18  2023 update-ca-certificates
+-rwxr-xr-x 1 root root       1182 Nov 19  2019 update-cracklib
+-rwxr-xr-x 1 root root     100904 Feb 17  2022 updatedb.plocate
+-rwxr-xr-x 1 root root         64 Dec  2  2022 update-grub
+lrwxrwxrwx 1 root root         11 Dec 18  2022 update-grub2 -> update-grub
+-rwxr-xr-x 1 root root        301 Mar 27  2015 update-grub-gfxpayload
+-rwxr-xr-x 1 root root        596 May  9  2022 update-icon-caches
+-rwxr-xr-x 1 root root       5969 Dec 24  2020 update-inetd
+-rwxr-xr-x 1 root root       1700 Feb  6  2022 update-info-dir
+-rwxr-xr-x 1 root root       6906 Jul 25  2023 update-initramfs
+-rwxr-xr-x 1 root root       3166 Jan  6  2017 update-java-alternatives
+-rwxr-xr-x 1 root root       3063 Jun 16  2023 update-locale
+-rwxr-xr-x 1 root root       9613 Dec 11  2021 update-mime
+-rwxr-xr-x 1 root root      35392 Mar 23  2022 update-passwd
+-rwxr-xr-x 1 root root       1753 Aug 30  2021 update-pciids
+-rwxr-xr-x 1 root root      17324 Dec  7  2021 update-rc.d
+-rwxr-xr-x 1 root root       3806 Mar 23  2022 update-shells
+-rwxr-xr-x 1 root root       1596 Dec  2  2022 upgrade-from-grub-legacy
+-rwxr-xr-x 1 root root      61096 Mar 25  2022 usb_modeswitch
+-rwxr-xr-x 1 root root      27418 Mar 25  2022 usb_modeswitch_dispatcher
+-rwxr-xr-x 1 root root      88680 Mar 25  2022 usbmuxd
+-rwxr-xr-x 1 root root     130720 Feb  6 14:54 useradd
+-rwxr-xr-x 1 root root      88936 Feb  6 14:54 userdel
+-rwxr-xr-x 1 root root     126424 Feb  6 14:54 usermod
+-rwxr-xr-x 1 root root      31576 Feb 21  2022 uuidd
+-rwxr-xr-x 1 root root       1773 Aug  2  2022 validlocale
+-rwxr-xr-x 1 root root      14488 Dec 16  2022 vcstime
+-rwxr-xr-x 1 root root      31296 Mar 24  2022 vdpa
+-rwxr-xr-x 1 root root      44808 Aug 22  2023 veritysetup
+lrwxrwxrwx 1 root root          3 Feb 16  2022 vgcfgbackup -> lvm
+lrwxrwxrwx 1 root root          3 Feb 16  2022 vgcfgrestore -> lvm
+lrwxrwxrwx 1 root root          3 Feb 16  2022 vgchange -> lvm
+lrwxrwxrwx 1 root root          3 Feb 16  2022 vgck -> lvm
+lrwxrwxrwx 1 root root          3 Feb 16  2022 vgconvert -> lvm
+lrwxrwxrwx 1 root root          3 Feb 16  2022 vgcreate -> lvm
+lrwxrwxrwx 1 root root          3 Feb 16  2022 vgdisplay -> lvm
+lrwxrwxrwx 1 root root          3 Feb 16  2022 vgexport -> lvm
+lrwxrwxrwx 1 root root          3 Feb 16  2022 vgextend -> lvm
+lrwxrwxrwx 1 root root          3 Feb 16  2022 vgimport -> lvm
+lrwxrwxrwx 1 root root          3 Feb 16  2022 vgimportclone -> lvm
+lrwxrwxrwx 1 root root          3 Feb 16  2022 vgmerge -> lvm
+lrwxrwxrwx 1 root root          3 Feb 16  2022 vgmknodes -> lvm
+lrwxrwxrwx 1 root root          3 Feb 16  2022 vgreduce -> lvm
+lrwxrwxrwx 1 root root          3 Feb 16  2022 vgremove -> lvm
+lrwxrwxrwx 1 root root          3 Feb 16  2022 vgrename -> lvm
+lrwxrwxrwx 1 root root          3 Feb 16  2022 vgs -> lvm
+lrwxrwxrwx 1 root root          3 Feb 16  2022 vgscan -> lvm
+lrwxrwxrwx 1 root root          3 Feb 16  2022 vgsplit -> lvm
+lrwxrwxrwx 1 root root          4 Feb  6 14:54 vigr -> vipw
+-rwxr-xr-x 1 root root      57888 Feb  6 14:54 vipw
+-rwxr-xr-x 1 root root      85888 Nov 29 23:52 virtlockd
+-rwxr-xr-x 1 root root      85696 Nov 29 23:52 virtlogd
+-rwxr-xr-x 1 root root     225064 Apr  3  2023 visudo
+-rwxr-xr-x 1 root root      14928 Aug 24  2022 vpddecode
+-rwxr-xr-x 1 root root     160232 Feb 23  2022 vsftpd
+-rwxr-xr-x 1 root root      39288 Feb 21  2022 wipefs
+-rwxr-xr-x 1 root root       1735 Apr  4  2022 wpa_action
+-rwxr-xr-x 1 root root     143680 Jun  4  2022 wpa_cli
+-rwxr-xr-x 1 root root    3397048 Jun  4  2022 wpa_supplicant
+-rwxr-xr-x 1 root root      14720 Dec  4  2021 wrmsr
+-rwxr-xr-x 1 root root       1407 Feb  9  2022 xfs_admin
+-rwxr-xr-x 1 root root        695 Feb  9  2022 xfs_bmap
+-rwxr-xr-x 1 root root      84448 Feb  9  2022 xfs_copy
+-rwxr-xr-x 1 root root     668080 Feb  9  2022 xfs_db
+-rwxr-xr-x 1 root root      14496 Feb  9  2022 xfs_estimate
+-rwxr-xr-x 1 root root        800 Feb  9  2022 xfs_freeze
+-rwxr-xr-x 1 root root      43184 Feb  9  2022 xfs_fsr
+-rwxr-xr-x 1 root root      39192 Feb  9  2022 xfs_growfs
+-rwxr-xr-x 1 root root       1294 Feb  9  2022 xfs_info
+-rwxr-xr-x 1 root root     204336 Feb  9  2022 xfs_io
+-rwxr-xr-x 1 root root      80200 Feb  9  2022 xfs_logprint
+-rwxr-xr-x 1 root root      26792 Feb  9  2022 xfs_mdrestore
+-rwxr-xr-x 1 root root        782 Feb  9  2022 xfs_metadump
+-rwxr-xr-x 1 root root       1040 Feb  9  2022 xfs_mkfile
+-rwxr-xr-x 1 root root        685 Feb  9  2022 xfs_ncheck
+-rwxr-xr-x 1 root root      92320 Feb  9  2022 xfs_quota
+-rwxr-xr-x 1 root root     613752 Feb  9  2022 xfs_repair
+-rwxr-xr-x 1 root root      18576 Feb  9  2022 xfs_rtcp
+-rwxr-xr-x 1 root root     108800 Feb  9  2022 xfs_scrub
+-rwxr-xr-x 1 root root       6006 Feb  9  2022 xfs_scrub_all
+-rwxr-xr-x 1 root root      43304 Feb  9  2022 xfs_spaceman
+-rwxr-xr-x 1 root root      99272 Jan 16 23:14 xtables-legacy-multi
+lrwxrwxrwx 1 root root         17 Jan 16 23:14 xtables-monitor -> xtables-nft-multi
+-rwxr-xr-x 1 root root     224296 Jan 16 23:14 xtables-nft-multi
+-rwxr-xr-x 1 root root      14488 Mar 25  2022 zerofree
+-rwxr-xr-x 1 root root      63816 Jan  2 15:22 zic
+-rwxr-xr-x 1 root root      55816 Feb 21  2022 zramctl
